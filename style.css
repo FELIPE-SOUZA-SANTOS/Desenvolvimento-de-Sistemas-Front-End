@@ -1,18 +1,74 @@
-body {
-    background-color: #111;
-    color: white;
-    font-family: Arial;
+h1{
+    margin: px;
+}
+
+#banner{
+    width: 100%;
+}
+
+h2{
     text-align: center;
-  }
-  
-  header {
-    background-color: purple;
-    padding: 20px;
-  }
-  
-  button {
-    background-color: pink;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 10px;
-  }
+}
+
+p{
+    text-align: center;
+}
+
+#missão{
+    font-size: 20px;
+    font-style: italic;
+}
+
+em{
+    color: red;
+}
+
+h3{
+    text-align: center;
+}
+
+ul{
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    margin-right: 15%;
+}
+
+#beneficios{
+    width: 50%
+    
+}
+
+.principal{
+    padding: 40px;
+}
+
+.beneficios{
+    padding: 40px;
+}
+
+nav a{
+    display: inline-block;
+    margin: 1% 0 0 0;
+    font-size: 30px;
+    padding: 40px;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    color: brown;
+}
+
+nav a:hover{
+    font-size: 31px;
+    color: peru;
+}
+
+footer{
+    text-align: center;
+    background: url(./img/bg.jpg);
+    padding: 15px 0px;
+}
+
+.copy{
+    color: white;
+}

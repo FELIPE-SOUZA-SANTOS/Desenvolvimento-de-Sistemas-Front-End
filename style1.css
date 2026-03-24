@@ -1,0 +1,169 @@
+header{
+  background-color: gray ;
+  padding: 10%;
+}
+
+body{
+    position: relative;
+    width: 1200px;
+    margin: 0;
+}
+
+nav{
+    position: absolute;
+    top: 150px;
+    padding-left: 150px;
+    text-align: center;
+}
+
+nav a{
+display: inline-block;
+margin-left: 150px;
+font-size: 150%;
+text-transform: uppercase;
+text-decoration: none;
+font-weight: bold;
+color: black;
+text-align: center;
+}
+ 
+ nav a:hover{
+    font-size: 34px;
+    color: #CD853F;
+    text-decoration: underline;
+ }
+ 
+ .produtos li{
+    border: 3px solid black;
+    border-radius: 15px;
+    display: inline-block;
+    text-align: center;
+    width: 30%;
+    padding: 50px 0 50px 0;
+    margin: 1%;
+ }
+
+.produtos li:hover{
+    border-color: #CD853F;
+}
+
+li:hover{
+    font-size: 120%;
+}
+
+.descricao{
+    font-size: 14px;
+}
+
+.preco{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+main {
+    width: 1080px;
+    margin: 0 auto;
+}
+
+form {
+    margin: 40px;
+}
+
+form label{
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+input[type="text"],input[type="email"],input[type="tel"] {
+    width: 50%;
+    padding: 0.6rem;
+    border: 2px solid #ccd595;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+fieldset {
+    width: 50%;
+    padding: 0.6rem;
+    border: 2px solid #ccd595;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+textarea {
+    width: 50%;
+    padding: 0.6rem;
+    border: 2px solid #ccd595;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+legend {
+    background-color: #ccd595;
+    font-size: 15px;
+    color: black;
+}
+
+option {
+    background-color: #ccd595;
+}
+.input-padrao {
+    display: block;
+    width: 50%;
+    padding: 10px 15px;
+}
+
+.contato{
+    padding-top: 30px;
+}
+
+.Enviar {
+    width: 20%;
+    padding: 25px;
+    background: orange;
+    margin: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 1s all;
+}
+
+.enviar:hover{
+    background: peru;
+    color: white;
+    font-size: 31px;
+    transform: scale(1.03) ;
+}
+
+table{
+    padding: 0 0 40px 40px;
+    margin-top: 15px;
+}
+
+thead{
+    background: #BBBBBB;
+    color: white;
+}
+
+tr, th{
+    border: 2px solid black;
+    padding: 5px 20px;
+}
+
+footer{
+    text-align: center;
+    background: url(./img/bg.jpg);
+    padding: 15px 0px;
+}
+
+.copy{
+    color: white;
+}
+
+ 

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<header>
+     <img class="principal" src="./img/logo.png" alt="Logotipo Barbearia Alura">
+    <nav>
+        <a href="index.html" class="logo">HOME</a>
+        <a href="Produtos.html" class="logo">PRODUTOS</a>
+        <a href="Contato.html">CONTATO</a>
+    </nav>
+</header>
+
+<body>
+    <main>
+<form action="">
+    
+<label for="nomeCompleto">Nome e Sobrenome</label>
+<input type="text" class="inputPadrao" required placeholder="Digite seu nome completo"> 
+
+<label for="email">E-mail</label>
+<input type="email" class="inputPadrao" required placeholder="Digite seu E-mail">
+
+<label for="telefone">Telefone</label>
+<input type="tel" class="inputPadrao" required placeholder="(XX) XXXXX-XXXX">
+
+<label for="mensagem">Mensagem</label>
+<textarea name="" id="" class="inputPadrao" cols="70" rows="10" placeholder="Digite sua mensagem" >Mensagem</textarea>
+
+<fieldset>
+    <legend>Como prefere nosso contato</legend>
+    <label for="radio-email">Email
+        <input type="radio" class="contato">
+    </label>
+   
+    <label for="radio-telefone">Telefone
+        <input type="radio" class="contato">
+    </label>
+
+    <label for="radio-whatsapp">Whatsapp 
+        <input type="radio" class="contato">
+    </label>
+</fieldset>
+
+<fieldset>
+    <legend>Qual horário prefere ser atendido</legend>
+    <select name="" id="">
+        <option value="manha">Manhã</option>
+        <option value="tarde">Tarde</option>
+        <option value="noite">Noite</option>
+    </select>
+</fieldset>
+
+<label for="checkbox">
+    <input class="contato" type="checkbox">Gostaria de receber novidades por E-mail?
+</label>
+<input type="submit" value="Enviar formulário" class="Enviar">
+
+</form>
+
+<table>
+
+    <thead>
+        <tr>
+        <th>Dia</th>
+        <th>Horário</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th>Segunda-Feira</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+        <tr>
+            <th>Terça-Feira</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+        <tr>
+            <th>Quarta-Feira</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+        <tr>
+            <th>Quinta-Feira</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+        <tr>
+            <th>Sexta-Feira</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+        <tr>
+            <th>Sábado</th>
+            <th>08:00 - 20:00 hrs</th>
+        </tr>
+
+    </tbody>
+    
+</table>
+
+    </main>
+
+</body>
+
+<footer>
+    <img src="./img/logo-branco.png" alt="Logo Alura">
+    <p class="copy">&copy; Copyrght Barbearia Alura - 2019</p>
+</footer>
+
+</html>
