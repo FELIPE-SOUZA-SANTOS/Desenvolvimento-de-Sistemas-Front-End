@@ -1,74 +1,66 @@
-h1{
-    margin: px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-#banner{
-    width: 100%;
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4ffe5e, #058837);
 }
 
-h2{
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
     text-align: center;
 }
 
-p{
-    text-align: center;
+h1 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #125810;
 }
 
-#missão{
-    font-size: 20px;
-    font-style: italic;
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-em{
-    color: red;
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
 }
 
-h3{
-    text-align: center;
-}
-
-ul{
-    display: inline-block;
-    vertical-align: top;
-    width: 20%;
-    margin-right: 15%;
-}
-
-#beneficios{
-    width: 50%
-    
-}
-
-.principal{
-    padding: 40px;
-}
-
-.beneficios{
-    padding: 40px;
-}
-
-nav a{
-    display: inline-block;
-    margin: 1% 0 0 0;
-    font-size: 30px;
-    padding: 40px;
-    text-transform: uppercase;
-    text-decoration: none;
-    font-weight: bold;
-    color: brown;
-}
-
-nav a:hover{
-    font-size: 31px;
-    color: peru;
-}
-
-footer{
-    text-align: center;
-    background: url(./img/bg.jpg);
-    padding: 15px 0px;
-}
-
-.copy{
+button {
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #125810;
     color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
+
+button:hover {
+    background: #0b773c;
+}
+
+.resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.obesidade { color: #e00a0a; }
